@@ -1,5 +1,5 @@
-## 繧ｯ繝ｩ繧ｹ荳隕ｧ
-### 蝓ｺ蠎輔け繝ｩ繧ｹ/豢ｾ逕溘け繝ｩ繧ｹ
+## クラス一覧
+### 基底クラス/派生クラス
 - `AutoCoder.Element`
     - `AutoCoder.Namespace`
     - `AutoCoder.Class`
@@ -14,5 +14,5 @@
 - `AutoCoder.Language`
 - `AutoCoder.Project`
 
-### 繧､繝ｳ繧ｿ繝ｼ繝輔ぉ繝ｼ繧ｹ
+### インターフェース
 - `AutoCoder.INestable`
