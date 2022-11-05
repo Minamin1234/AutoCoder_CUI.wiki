@@ -1,6 +1,6 @@
 ## クラス一覧
 ### 基底クラス/派生クラス
-- `AutoCoder.Element`
+- [`AutoCoder.Element`](./Class)
     - `AutoCoder.Namespace`
     - `AutoCoder.Class`
     - `AutoCoder.Function`
