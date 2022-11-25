@@ -37,6 +37,3 @@
 - `AutoCoder.Struct`
 - `AutoCoder.Type`
 - `AutoCoder.Enum`
-
-### ‚»‚Ì‘¼
-<iframe src="./Class.md"></iframe>
